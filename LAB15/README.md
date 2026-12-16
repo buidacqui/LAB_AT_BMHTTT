@@ -2,15 +2,15 @@
 
 > Link YouTube quá trình thực hiện bài lab: https://www.youtube.com/watch?v=KWpdBTnn1Q0 
 
-## Thông tin sinh viên
+  ## Thông tin sinh viên
 
-  Mục               Nội dung
-  ----------------- --------------------------------------------
-  Họ và tên         Bùi Đắc Quí
-  Mã số sinh viên   1150080033
-  Lớp               CNPM1
-  Học phần          Thực hành An toàn Hệ thống thông tin
-  Tên bài Lab       LAB 6 -- AN TOÀN MẠNG VÀ GIÁM SÁT HỆ THỐNG
+| Mục | Nội dung |
+| --- | --- |
+| Họ và tên | Bùi Đắc Quí |
+| Mã số sinh viên | 1150080033 |
+| Lớp | CNPM1 |
+| Học phần | Thực hành An toàn Hệ thống thông tin |
+| Tên bài Lab | LAB 6 - AN TOÀN MẠNG VÀ GIÁM SÁT HỆ THỐNG |
 
 ## Phần 1 -- Các bài thực hành
 
