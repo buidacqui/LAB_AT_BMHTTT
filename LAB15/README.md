@@ -46,9 +46,11 @@ Chạy chương trình:
 
 ### B. Mở rộng giám sát Disk
 
--   Tạo bản sao chương trình giám sát, giữ nguyên file gốc.
--   Sử dụng `psutil.disk_usage()` để lấy phần trăm dung lượng ổ đĩa.
--   Hiển thị thông tin Disk cùng CPU và RAM.
+Tạo bản sao chương trình giám sát, giữ nguyên file gốc.
+
+Sử dụng `psutil.disk_usage()` để lấy phần trăm dung lượng ổ đĩa.
+
+Hiển thị thông tin Disk cùng CPU và RAM.
 
 ``` python
 disk = psutil.disk_usage(str(Path.home())).percent
