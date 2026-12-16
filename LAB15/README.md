@@ -31,8 +31,11 @@
 ### A. Tkinter Port Scanner
 
 Tạo giao diện `mo_rong/port_gui.py` bằng thư viện Tkinter.
+
 Sử dụng Socket kiểm tra các cổng TCP `80`, `443` và cổng LAB 6 (mặc định `8080`).
+
 Kiểm tra trên máy cục bộ `127.0.0.1`.
+
 Xác nhận cổng `8080` chuyển từ `OPEN` sang `CLOSED` khi dừng Web Server.
 
 Chạy chương trình:
@@ -52,24 +55,7 @@ disk = psutil.disk_usage(str(Path.home())).percent
 text += f"\nDisk: {disk:.1f}%"
 ```
 
-## Phần 3 -- Công nghệ sử dụng
-
-  -----------------------------------------------------------------------
-  Công nghệ/thư viện                  Chức năng
-  ----------------------------------- -----------------------------------
-  Python                              Xây dựng các chương trình thực hành
-
-  Socket                              Kiểm tra kết nối và cổng TCP
-
-  Tkinter                             Xây dựng giao diện đồ họa
-
-  psutil                              Giám sát CPU, RAM và Disk
-
-  Scapy/Wireshark                     Hỗ trợ bắt và phân tích gói tin
-                                      (nếu được sử dụng trong bài)
-  -----------------------------------------------------------------------
-
-## Phần 4 -- Cấu trúc dự án
+## Phần 3 -- Cấu trúc dự án
 
 ``` text
 Lab06/
